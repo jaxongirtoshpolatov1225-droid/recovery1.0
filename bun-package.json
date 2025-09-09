@@ -1,0 +1,16 @@
+{
+  "name": "recovery-1.0-bun",
+  "version": "1.0.0",
+  "description": "Recovery 1.0 with Bun.js",
+  "scripts": {
+    "dev": "concurrently \"bun run server\" \"bun run client\"",
+    "server": "cd server && bun --watch src/index.ts",
+    "client": "cd client && bun run vite",
+    "build": "cd client && bun run build",
+    "start": "cd server && bun dist/index.js",
+    "install-all": "bun install && cd server && bun install && cd ../client && bun install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
